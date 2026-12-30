@@ -2,6 +2,8 @@
 
 A Poisson goal-model predictor for World Cup 2026 — win/draw/loss probabilities and scoreline heatmaps from real match data.
 
+**▶ Live app: [ikigai-world-cup-predictor.streamlit.app](https://ikigai-world-cup-predictor.streamlit.app)** — pick any two teams and get the predictions interactively.
+
 ## Preview
 
 | Scoreline Heatmap | Sample Prediction Output |
